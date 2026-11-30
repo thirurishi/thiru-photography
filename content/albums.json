@@ -44,7 +44,31 @@
   {
     "title": "Paris",
     "category": "landscapes",
-    "note": "Landscapes",
+    "note": "France",
+    "photos": []
+  },
+  {
+    "title": "Strasbourg",
+    "category": "landscapes",
+    "note": "France",
+    "photos": []
+  },
+  {
+    "title": "Rennes",
+    "category": "landscapes",
+    "note": "France",
+    "photos": []
+  },
+  {
+    "title": "Mysore",
+    "category": "landscapes",
+    "note": "India",
+    "photos": []
+  },
+  {
+    "title": "Coorg",
+    "category": "landscapes",
+    "note": "India",
     "photos": []
   }
 ]
