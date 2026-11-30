@@ -1,0 +1,72 @@
+media:
+  input: photos
+  output: /photos
+  categories: [image]
+
+content:
+  - name: albums
+    label: Albums (Selected Work)
+    type: file
+    path: content/albums.json
+    list: true
+    fields:
+      - name: title
+        label: Album name
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        required: true
+        options:
+          values: [corporate, couples, portraits, cars, landscapes]
+      - name: note
+        label: Place or short note
+        type: string
+      - name: photos
+        label: Photos (first one = cover)
+        type: image
+        options:
+          multiple: { max: 30 }
+
+  - name: reviews
+    label: Client reviews
+    type: file
+    path: content/reviews.json
+    list: true
+    fields:
+      - name: quote
+        label: Review (1–2 lines)
+        type: text
+        required: true
+      - name: name
+        label: Client name
+        type: string
+      - name: role
+        label: Role · Company / event
+        type: string
+
+  - name: site
+    label: Site settings
+    type: file
+    path: content/site.json
+    fields:
+      - name: heroPhoto
+        label: Hero photo of you (cut-out PNG)
+        type: image
+      - name: aboutPhoto
+        label: About portrait
+        type: image
+      - name: events
+        label: Events covered
+        type: number
+      - name: photosDelivered
+        label: Photos delivered
+        type: number
+      - name: deliveryHours
+        label: Average delivery (hours)
+        type: number
+      - name: trustedBy
+        label: Trusted by (client / event names)
+        type: string
+        list: true
