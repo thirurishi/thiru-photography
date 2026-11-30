@@ -4,5 +4,10 @@
   "events": 9,
   "photosDelivered": 1500,
   "deliveryHours": 48,
-  "trustedBy": []
+  "trustedBy": [
+    "The AI Collective",
+    "QuickSort",
+    "Cerebras",
+    "emlyon business school"
+  ]
 }

@@ -1,5 +1,50 @@
 [
-  {"title": "Hackathon 1", "category": "corporate", "note": "Paris", "photos": []},
-  {"title": "Vinod and Shakti", "category": "couples", "note": "Couple shoot", "photos": []},
-  {"title": "Shersh and Amal", "category": "couples", "note": "Couple shoot", "photos": []}
+  {
+    "title": "Luo Build Night",
+    "category": "corporate",
+    "note": "emlyon business school, Paris",
+    "photos": []
+  },
+  {
+    "title": "Cerebras Cafe Compute Paris",
+    "category": "corporate",
+    "note": "Paris",
+    "photos": []
+  },
+  {
+    "title": "The AI Collective Demo Night",
+    "category": "corporate",
+    "note": "Paris",
+    "photos": []
+  },
+  {
+    "title": "Sherly and Amal",
+    "category": "couples",
+    "note": "Couple shoot",
+    "photos": []
+  },
+  {
+    "title": "Vinoth and Shakthi",
+    "category": "couples",
+    "note": "Couple shoot",
+    "photos": []
+  },
+  {
+    "title": "Portraits",
+    "category": "portraits",
+    "note": "People I've photographed",
+    "photos": []
+  },
+  {
+    "title": "Car shoot",
+    "category": "cars",
+    "note": "Automotive",
+    "photos": []
+  },
+  {
+    "title": "Paris",
+    "category": "landscapes",
+    "note": "Landscapes",
+    "photos": []
+  }
 ]

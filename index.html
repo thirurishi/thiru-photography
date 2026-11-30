@@ -270,7 +270,7 @@ footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;f
 
 <div class="proof"><div class="wrap">
  <div class="mini"><div><b id="miniE">9+</b><span class="k" data-i="m1">events covered</span></div><div><b>48h</b><span class="k" data-i="m2">delivery</span></div><div><b>3</b><span class="k" data-i="m3">languages</span></div></div>
- <div class="trust"><span class="k" style="border:0;padding-left:0" data-i="trusted">Trusted by</span><span id="trustList"><span>Client name</span><span>Hackathon name</span><span>Meetup name</span></span></div>
+ <div class="trust"><span class="k" style="border:0;padding-left:0" data-i="trusted">Trusted by</span><span id="trustList"><span>The AI Collective</span><span>QuickSort</span><span>Cerebras</span><span>emlyon business school</span></span></div>
 </div></div>
 
 <div class="film" aria-hidden="true"><div class="strip" id="strip"><div class="holes"></div><div class="t">THIRU PHOTOGRAPHY ● CORPORATE EVENTS ● WEDDINGS ● COUPLES ● GRADUATIONS ● VIDEO SONGS ● PORTRAITS ● CARS ● LANDSCAPES ● EUROPE ● INDIA ● THIRU PHOTOGRAPHY ● CORPORATE EVENTS ● WEDDINGS ● COUPLES ● GRADUATIONS ● VIDEO SONGS ● PORTRAITS ● CARS ● LANDSCAPES ● EUROPE ● INDIA ●</div><div class="holes"></div></div></div>
@@ -333,9 +333,9 @@ footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;f
  <div class="albums" id="albums"></div>
  <p class="note" style="margin-top:12px">Striped covers are placeholders — your real photos replace them.</p>
  <div class="stories">
-  <div class="story rv-in"><span class="k">Featured story · Corporate event</span><div class="d">Hackathon 1</div><p>Two days, X photos, delivered in 48h. One line about what the client needed and how you covered it.</p></div>
-  <div class="story rv-in"><span class="k">Featured story · Couple shoot</span><div class="d">Vinod and Shakti</div><p>One line about the mood, the places you chose and how they felt on the day.</p></div>
-  <div class="story rv-in"><span class="k">Featured story · Couple shoot</span><div class="d">Shersh and Amal</div><p>One line about the mood, the places you chose and how they felt on the day.</p></div>
+  <div class="story rv-in"><span class="k">Featured story · Build night</span><div class="d">Luo Build Night</div><p>60+ builders shipping AI projects in one night at emlyon business school, co-hosted by QuickSort and The AI Collective.</p></div>
+  <div class="story rv-in"><span class="k">Featured story · Tech talk</span><div class="d">Cerebras Cafe Compute</div><p>An evening on AI hardware and inference in Paris, co-hosted by OpenAI, The AI Collective and QuickSort.</p></div>
+  <div class="story rv-in"><span class="k">Featured story · Couple shoot</span><div class="d">Vinoth and Shakthi</div><p>One line about the mood, the places you chose and how they felt on the day.</p></div>
  </div>
 </div></section>
 
@@ -397,12 +397,12 @@ footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;f
    The first photo is the album cover. Empty strings "" show placeholders. */
 const P=n=>Array(n).fill("");
 let ALBUMS = [
- {cat:"corporate",title:"Hackathon 1",note:"Paris",photos:P(6)},
- {cat:"corporate",title:"Hackathon 2",note:"Paris",photos:P(6)},
- {cat:"corporate",title:"Hackathon 3",note:"Paris",photos:P(6)},
- {cat:"couples",title:"Vinod and Shakti",note:"Couple shoot",photos:P(12)},
- {cat:"couples",title:"Shersh and Amal",note:"Couple shoot",photos:P(12)},
- {cat:"portraits",title:"Portrait sessions",note:"Portraits",photos:P(10)},
+ {cat:"corporate",title:"Luo Build Night",note:"emlyon business school, Paris",photos:P(10)},
+ {cat:"corporate",title:"Cerebras Cafe Compute Paris",note:"Paris",photos:P(10)},
+ {cat:"corporate",title:"The AI Collective Demo Night",note:"Paris",photos:P(10)},
+ {cat:"couples",title:"Sherly and Amal",note:"Couple shoot",photos:P(12)},
+ {cat:"couples",title:"Vinoth and Shakthi",note:"Couple shoot",photos:P(12)},
+ {cat:"portraits",title:"Portraits",note:"People I've photographed",photos:P(15)},
  {cat:"cars",title:"Car shoot",note:"Automotive",photos:P(10)},
  {cat:"landscapes",title:"Paris",note:"Landscapes",photos:P(12)}
 ];
