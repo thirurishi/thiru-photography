@@ -502,9 +502,12 @@ else{
    .from('.cast span,.vert',{opacity:0,y:-10,stagger:.04,duration:.4},'-=.4')
    .from('.hl > *,.hr > *',{opacity:0,y:20,stagger:.07,duration:.5},'-=.3')
    .add(()=>{intro.remove();ScrollTrigger.refresh()});
- gsap.to('#Lme',{yPercent:25,scale:.7,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
- gsap.to('#Lname',{yPercent:-25,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
- gsap.to('#Ldisc',{scale:1.3,ease:'none',scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:true}});
+ const heroL=['#Lme','#Lname','#Ldisc'];
+ const heroReset=()=>gsap.set(heroL,{yPercent:0,scale:1,overwrite:true});
+ const heroTl=gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#home',start:'top top',end:'bottom top',scrub:0.4,invalidateOnRefresh:true,onLeaveBack:heroReset}});
+ heroTl.fromTo('#Lme',{yPercent:0,scale:1},{yPercent:25,scale:.7},0).fromTo('#Lname',{yPercent:0},{yPercent:-25},0).fromTo('#Ldisc',{scale:1},{scale:1.3},0);
+ addEventListener('scroll',()=>{if(scrollY<2){heroTl.progress(0);heroReset()}},{passive:true});
+ addEventListener('resize',()=>{if(scrollY<2)heroReset()});
  gsap.fromTo('#strip',{xPercent:5},{xPercent:-25,ease:'none',scrollTrigger:{trigger:'.film',start:'top bottom',end:'bottom top',scrub:true}});
  gsap.from('.st',{scale:.5,opacity:0,stagger:.12,duration:.7,ease:'back.out(1.6)',scrollTrigger:{trigger:'.stats',start:'top 85%'}});
  gsap.from('.curtain',{y:120,ease:'none',scrollTrigger:{trigger:'.curtain',start:'top bottom',end:'top 40%',scrub:true}});
