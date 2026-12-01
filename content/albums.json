@@ -65,21 +65,27 @@
     "category": "couples",
     "note": "Couple shoot",
     "photos": [
-      "/photos/DSC09981.JPG",
-      "/photos/DSC00038.JPG",
-      "/photos/DSC00029.JPG",
-      "/photos/DSC00033.JPG",
-      "/photos/DSC00044.JPG",
-      "/photos/DSC00046.JPG",
-      "/photos/DSC09938.JPG",
-      "/photos/DSC09962.JPG",
-      "/photos/DSC09987.JPG"
+      "/photos/DSC00029.tif",
+      "/photos/DSC00036.tif",
+      "/photos/DSC00042.tif",
+      "/photos/DSC00043.tif",
+      "/photos/DSC00044.tif",
+      "/photos/DSC00046.tif",
+      "/photos/DSC09956.tif"
     ]
   },
   {
     "title": "Portraits",
     "category": "portraits",
-    "note": "People I've photographed"
+    "note": "People I've photographed",
+    "photos": [
+      "/photos/DSC00900.JPG",
+      "/photos/DSC00921.JPG",
+      "/photos/DSC00993.JPG",
+      "/photos/DSC01012.JPG",
+      "/photos/DSC01038.JPG",
+      "/photos/DSC01124.jpg"
+    ]
   },
   {
     "title": "Car shoot",
@@ -89,12 +95,21 @@
   {
     "title": "Paris",
     "category": "landscapes",
-    "note": "France"
+    "note": "France",
+    "photos": [
+      "/photos/DSC01178.JPG",
+      "/photos/DSC01236.JPG",
+      "/photos/DSC01243.JPG"
+    ]
   },
   {
     "title": "Strasbourg",
     "category": "landscapes",
-    "note": "France"
+    "note": "France",
+    "photos": [
+      "/photos/DSC00216.JPG",
+      "/photos/DSC00217.JPG"
+    ]
   },
   {
     "title": "Rennes",
