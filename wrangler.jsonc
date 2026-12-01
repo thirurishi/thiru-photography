@@ -2,6 +2,9 @@
   "name": "thiru-photography",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
+  "build": {
+    "command": "npm install --no-save --no-audit --no-fund sharp@0.33.5 && node scripts/optimize.mjs"
+  },
   "assets": {
     "directory": "./",
     "not_found_handling": "single-page-application"

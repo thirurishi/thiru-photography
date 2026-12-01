@@ -1,5 +1,5 @@
 /content/*
   Cache-Control: no-cache
 
-/photos/*
+/thumbs/*
   Cache-Control: public, max-age=604800

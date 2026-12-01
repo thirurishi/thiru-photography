@@ -421,7 +421,7 @@ document.getElementById('en').onclick=()=>setLang('en');document.getElementById(
 try{if(localStorage.getItem('lang')==='fr')setLang('fr')}catch(e){}
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const thumb=(src,w)=>/netlify\.app$/.test(location.hostname)&&src.startsWith('/')?`/.netlify/images?url=${encodeURIComponent(src)}&w=${w}&q=75`:src;
+const thumb=(src,w)=>{const m=/^\/photos\/(.+)\.[^.]+$/.exec(src||'');return m&&!/^(localhost|127\.)/.test(location.hostname)&&/^https?:$/.test(location.protocol)?`/thumbs/${w>1000?'lg':'sm'}/${m[1]}.webp`:src};
 const CATN={corporate:'Corporate event',couples:'Couple shoot',portraits:'Portraits',cars:'Cars',landscapes:'Landscapes'};
 const albumsEl=document.getElementById('albums');
 function renderAlbums(f){const list=ALBUMS.map((a,i)=>({a,i})).filter(x=>f==='all'||x.a.cat===f);
@@ -460,8 +460,8 @@ Promise.all([getJSON('content/albums.json'),getJSON('content/reviews.json'),getJ
  if(live.length){ALBUMS=live;const pn=document.getElementById('phnote');if(pn)pn.remove();const on=document.querySelector('#filters .on');renderAlbums(on?on.dataset.f:'all')}
  if(Array.isArray(rv)&&rv.length){REVIEWS=rv.filter(r=>r&&r.quote).map(r=>({quote:r.quote,name:r.name||'',role:r.role||''}));renderReviews()}
  if(st){
-  if(st.heroPhoto)document.querySelector('[data-slot=hero]').innerHTML=`<img src="${esc(st.heroPhoto)}" alt="Thiru holding his camera" style="width:100%;height:auto">`;
-  if(st.aboutPhoto)document.querySelector('[data-slot=about]').innerHTML=`<img src="${esc(st.aboutPhoto)}" alt="Portrait of Thirumurugan Kumar" style="width:100%;height:100%;object-fit:cover">`;
+  if(st.heroPhoto)document.querySelector('[data-slot=hero]').innerHTML=`<img src="${esc(thumb(st.heroPhoto,2000))}" onerror="this.onerror=null;this.src='${esc(st.heroPhoto)}'" alt="Thiru holding his camera" style="width:100%;height:auto">`;
+  if(st.aboutPhoto)document.querySelector('[data-slot=about]').innerHTML=`<img src="${esc(thumb(st.aboutPhoto,1200))}" onerror="this.onerror=null;this.src='${esc(st.aboutPhoto)}'" alt="Portrait of Thirumurugan Kumar" style="width:100%;height:100%;object-fit:cover">`;
   const nums=document.querySelectorAll('.cnt');[st.events,st.photosDelivered,st.deliveryHours].forEach((v,i)=>{if(v&&nums[i])nums[i].dataset.n=v});
   if(st.events)document.getElementById('miniE').textContent=st.events+'+';
   if(st.deliveryHours){const m=document.querySelectorAll('.mini b')[1];if(m)m.textContent=st.deliveryHours+'h'}
