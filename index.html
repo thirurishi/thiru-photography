@@ -331,7 +331,7 @@ footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;f
   <div class="filters" id="filters"><button class="on" data-f="all">All</button><button data-f="corporate">Corporate events</button><button data-f="couples">Couple shoots</button><button data-f="portraits">Portraits</button><button data-f="cars">Cars</button><button data-f="landscapes">Landscapes</button></div>
  </div>
  <div class="albums" id="albums"></div>
- <p class="note" style="margin-top:12px">Striped covers are placeholders — your real photos replace them.</p>
+ <p class="note" id="phnote" style="margin-top:12px">Striped covers are placeholders — your real photos replace them.</p>
  <div class="stories">
   <div class="story rv-in"><span class="k">Featured story · Build night</span><div class="d">Luo Build Night</div><p>60+ builders shipping AI projects in one night at emlyon business school, co-hosted by QuickSort and The AI Collective.</p></div>
   <div class="story rv-in"><span class="k">Featured story · Tech talk</span><div class="d">Cerebras Cafe Compute</div><p>An evening on AI hardware and inference in Paris, co-hosted by OpenAI, The AI Collective and QuickSort.</p></div>
@@ -432,7 +432,7 @@ renderAlbums('all');
 
 const av=document.getElementById('av'),avg=document.getElementById('avg');let shown=[],album=null;
 function openAlbum(i){album=ALBUMS[i];shown=album.photos.map((src,k)=>({src,title:album.title+' — '+(k+1),cat:album.cat}));
- document.getElementById('avt').textContent=album.title;document.getElementById('avk').textContent=(CATN[album.cat]||album.cat)+' · '+album.note+' · '+shown.length+' photos';
+ document.getElementById('avt').textContent=album.title;document.getElementById('avk').textContent=[CATN[album.cat]||album.cat,album.note,shown.length+' photos'].filter((v,k,arr)=>v&&arr.indexOf(v)===k&&!(k===1&&v===arr[0])).join(' · ');
  avg.innerHTML=shown.map((p,k)=>`<button class="tile ${k%5===0?'w':k%7===3?'t':''}" data-k="${k}" aria-label="Open photo ${k+1}">${p.src?`<img loading="lazy" src="${esc(thumb(p.src,900))}" onerror="this.onerror=null;this.src='${esc(p.src)}'" alt="${esc(p.title)}">`:`<div class="ph2"><i>${esc(CATN[p.cat]||p.cat)}</i><span>Photo ${k+1}</span></div>`}</button>`).join('');
  av.classList.add('open');av.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('avx').focus();
  if(window.gsap)gsap.from('#avg .tile',{opacity:0,y:24,duration:.5,stagger:.04});}
@@ -457,7 +457,7 @@ renderReviews();
 const getJSON=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([getJSON('content/albums.json'),getJSON('content/reviews.json'),getJSON('content/site.json')]).then(([al,rv,st])=>{
  const live=Array.isArray(al)?al.map(a=>({cat:a.category||'corporate',title:a.title||'Untitled',note:a.note||'',photos:(a.photos||[]).filter(Boolean)})).filter(a=>a.photos.length):[];
- if(live.length){ALBUMS=live;const on=document.querySelector('#filters .on');renderAlbums(on?on.dataset.f:'all')}
+ if(live.length){ALBUMS=live;const pn=document.getElementById('phnote');if(pn)pn.remove();const on=document.querySelector('#filters .on');renderAlbums(on?on.dataset.f:'all')}
  if(Array.isArray(rv)&&rv.length){REVIEWS=rv.filter(r=>r&&r.quote).map(r=>({quote:r.quote,name:r.name||'',role:r.role||''}));renderReviews()}
  if(st){
   if(st.heroPhoto)document.querySelector('[data-slot=hero]').innerHTML=`<img src="${esc(st.heroPhoto)}" alt="Thiru holding his camera" style="width:100%;height:auto">`;
