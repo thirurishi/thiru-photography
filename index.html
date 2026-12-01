@@ -465,7 +465,7 @@ Promise.all([getJSON('content/albums.json'),getJSON('content/reviews.json'),getJ
  if(Array.isArray(rv)&&rv.length){REVIEWS=rv.filter(r=>r&&r.quote).map(r=>({quote:r.quote,name:r.name||'',role:r.role||''}));renderReviews()}
  if(st){
   if(st.heroPhoto)document.querySelector('[data-slot=hero]').innerHTML=`<img src="${esc(thumb(st.heroPhoto,2000))}" onerror="this.onerror=null;this.src='${esc(st.heroPhoto)}'" alt="Thiru holding his camera" style="width:100%;height:auto">`;
-  if(st.aboutPhoto)document.querySelector('[data-slot=about]').innerHTML=`<img src="${esc(thumb(st.aboutPhoto,1200))}" onerror="this.onerror=null;this.src='${esc(st.aboutPhoto)}'" alt="Portrait of Thirumurugan Kumar" style="width:100%;height:100%;object-fit:cover;object-position:50% 25%">`;
+  if(st.aboutPhoto)document.querySelector('[data-slot=about]').innerHTML=`<img src="${esc(thumb(st.aboutPhoto,1200))}" onerror="this.onerror=null;this.src='${esc(st.aboutPhoto)}'" alt="Portrait of Thirumurugan Kumar" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%">`;
   const nums=document.querySelectorAll('.cnt');[st.events,st.photosDelivered,st.deliveryHours].forEach((v,i)=>{if(v&&nums[i])nums[i].dataset.n=v});
   if(st.events)document.getElementById('miniE').textContent=st.events+'+';
   if(st.deliveryHours){const m=document.querySelectorAll('.mini b')[1];if(m)m.textContent=st.deliveryHours+'h'}
