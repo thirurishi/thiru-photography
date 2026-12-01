@@ -4,6 +4,8 @@
     "category": "corporate",
     "note": "Station F, Paris",
     "photos": [
+      "/photos/DSC01719.JPG",
+      "/photos/DSC01801.JPG",
       "/photos/DSC01658.JPG",
       "/photos/DSC01659.JPG",
       "/photos/DSC01673.JPG",
@@ -11,7 +13,6 @@
       "/photos/DSC01702.JPG",
       "/photos/DSC01706.JPG",
       "/photos/DSC01715.JPG",
-      "/photos/DSC01719.JPG",
       "/photos/DSC01723.JPG",
       "/photos/DSC01732.JPG",
       "/photos/DSC01736.JPG",
@@ -21,7 +22,6 @@
       "/photos/DSC01775.JPG",
       "/photos/DSC01790.JPG",
       "/photos/DSC01792.JPG",
-      "/photos/DSC01801.JPG",
       "/photos/DSC01815.JPG",
       "/photos/DSC01830.JPG"
     ]
@@ -31,6 +31,7 @@
     "category": "corporate",
     "note": "emlyon business school, Paris",
     "photos": [
+      "/photos/DSC00809.jpg",
       "/photos/DSC00052.jpg",
       "/photos/DSC00563.jpg",
       "/photos/DSC00596.jpg",
@@ -46,14 +47,27 @@
       "/photos/DSC00818.jpg",
       "/photos/DSC00841.jpg",
       "/photos/DSC00847.jpg",
-      "/photos/DSC00752.jpg",
-      "/photos/DSC00809.jpg"
+      "/photos/DSC00752.jpg"
     ]
   },
   {
     "title": "Cerebras Cafe Compute Paris",
     "category": "corporate",
-    "note": "Paris"
+    "note": "Paris",
+    "photos": [
+      "/photos/IMG_8299.jpg",
+      "/photos/DSC06202.jpg",
+      "/photos/IMG_8088.jpg",
+      "/photos/IMG_8305.jpg",
+      "/photos/IMG_8494.jpg",
+      "/photos/DSC06211.jpg",
+      "/photos/IMG_8093.jpg",
+      "/photos/IMG_8124.jpg",
+      "/photos/IMG_8300.jpg",
+      "/photos/IMG_8401.jpg",
+      "/photos/IMG_8355.jpg",
+      "/photos/IMG_8440.jpg"
+    ]
   },
   {
     "title": "The AI Collective Demo Night",
@@ -100,16 +114,17 @@
     "category": "portraits",
     "note": "People I've photographed",
     "photos": [
-      "/photos/DSC00900.JPG",
-      "/photos/DSC00921.JPG",
       "/photos/DSC00993.JPG",
       "/photos/DSC01012.JPG",
-      "/photos/DSC01038.JPG",
       "/photos/DSC01124.jpg",
       "/photos/DSC01496.JPG",
       "/photos/DSC01506.JPG",
       "/photos/DSC01519.JPG",
-      "/photos/DSC04152.JPG"
+      "/photos/DSC04152.JPG",
+      "/photos/DSC05122.JPG",
+      "/photos/DSC05148.JPG",
+      "/photos/DSC01206.jpg",
+      "/photos/DSC00051.jpg"
     ]
   },
   {
