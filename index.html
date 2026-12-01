@@ -162,6 +162,10 @@ h2.d em{font-style:normal;color:var(--red)}
 .album h3{font-family:Anton,sans-serif;font-weight:400;font-size:30px;line-height:1;margin:2px 0 6px;text-transform:uppercase}
 .album .meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
 .album .open{color:var(--off)}
+#avg{display:block;columns:3 300px;column-gap:10px;margin-top:28px}
+#avg .tile{display:block;width:100%;margin:0 0 10px;break-inside:avoid}
+#avg .tile img{height:auto}
+#avg .tile .ph2{position:relative;aspect-ratio:4/5}
 .av{position:fixed;inset:0;z-index:80;background:var(--bk);overflow-y:auto;display:none;padding-bottom:60px}
 .av.open{display:block}
 .avh{position:sticky;top:0;z-index:2;background:rgba(11,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -433,7 +437,7 @@ renderAlbums('all');
 const av=document.getElementById('av'),avg=document.getElementById('avg');let shown=[],album=null;
 function openAlbum(i){album=ALBUMS[i];shown=album.photos.map((src,k)=>({src,title:album.title+' — '+(k+1),cat:album.cat}));
  document.getElementById('avt').textContent=album.title;document.getElementById('avk').textContent=[CATN[album.cat]||album.cat,album.note,shown.length+' photos'].filter((v,k,arr)=>v&&arr.indexOf(v)===k&&!(k===1&&v===arr[0])).join(' · ');
- avg.innerHTML=shown.map((p,k)=>`<button class="tile ${k%5===0?'w':k%7===3?'t':''}" data-k="${k}" aria-label="Open photo ${k+1}">${p.src?`<img loading="lazy" src="${esc(thumb(p.src,900))}" onerror="this.onerror=null;this.src='${esc(p.src)}'" alt="${esc(p.title)}">`:`<div class="ph2"><i>${esc(CATN[p.cat]||p.cat)}</i><span>Photo ${k+1}</span></div>`}</button>`).join('');
+ avg.innerHTML=shown.map((p,k)=>`<button class="tile" data-k="${k}" aria-label="Open photo ${k+1}">${p.src?`<img loading="lazy" src="${esc(thumb(p.src,900))}" onerror="this.onerror=null;this.src='${esc(p.src)}'" alt="${esc(p.title)}">`:`<div class="ph2"><i>${esc(CATN[p.cat]||p.cat)}</i><span>Photo ${k+1}</span></div>`}</button>`).join('');
  av.classList.add('open');av.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('avx').focus();
  if(window.gsap)gsap.from('#avg .tile',{opacity:0,y:24,duration:.5,stagger:.04});}
 function closeAlbum(){av.classList.remove('open');document.body.style.overflow=''}
