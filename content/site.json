@@ -1,13 +1,13 @@
 {
   "heroPhoto": "/photos/hero-cutout.webp",
+  "aboutPhoto": "/photos/IMG_0739.JPEG",
   "events": 9,
-  "photosDelivered": 1500,
+  "photosDelivered": 2500,
   "deliveryHours": 48,
   "trustedBy": [
     "The AI Collective",
     "QuickSort",
     "Cerebras",
     "emlyon business school"
-  ],
-  "aboutPhoto": "/photos/about-portrait.jpg"
+  ]
 }
